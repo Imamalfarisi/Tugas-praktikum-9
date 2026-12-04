@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portofolio Imam Fadhilah Al Farisi, Front-End Developer dan UI Designer."
+    />
+    <title>Imam Fadhilah Al Farisi — Front-End Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                ink: "#111827",
+                cyan: "#67e8f9",
+                violet: "#a78bfa",
+              },
+            },
+            fontFamily: {
+              sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+
+      .hero-grid {
+        background-image:
+          linear-gradient(rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+        background-size: 56px 56px;
+        mask-image: radial-gradient(ellipse at center, #000 0%, transparent 85%);
+      }
+
+      @keyframes hero-glow-pulse {
+        0%,
+        100% {
+          opacity: 0.35;
+        }
+
+        50% {
+          opacity: 0.75;
+        }
+      }
+
+      .hero-glow {
+        animation: hero-glow-pulse 8s ease-in-out infinite;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        .hero-glow {
+          animation: none;
+          opacity: 0.5;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-slate-50 font-sans text-slate-800 antialiased">
+    <header
+      class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur"
+    >
+      <nav
+        class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 sm:px-8"
+        aria-label="Navigasi utama"
+      >
+        <a
+          href="#home"
+          class="text-lg font-extrabold tracking-tight text-brand-ink transition hover:text-violet-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 focus-visible:ring-offset-4"
+        >
+          imam<span class="text-violet-600">.</span>
+        </a>
+
+        <button
+          id="menu-button"
+          type="button"
+          class="inline-flex items-center justify-center rounded-lg p-2 text-slate-700 transition hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 md:hidden"
+          aria-label="Buka menu navigasi"
+          aria-controls="navigation-menu"
+          aria-expanded="false"
+        >
+          <svg
+            id="menu-icon"
+            class="h-6 w-6"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
+          >
+            <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+
+        <div
+          id="navigation-menu"
+          class="absolute left-0 right-0 top-full hidden border-b border-slate-200 bg-white px-5 pb-4 shadow-lg md:static md:flex md:items-center md:border-0 md:bg-transparent md:p-0 md:shadow-none"
+        >
+          <div class="flex flex-col gap-1 md:flex-row md:items-center md:gap-8">
+            <a
+              class="rounded-md px-3 py-2 text-sm font-medium text-slate-600 transition hover:text-violet-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 md:px-0"
+              href="#home"
+              >Home</a
+            >
+            <a
+              class="rounded-md px-3 py-2 text-sm font-medium text-slate-600 transition hover:text-violet-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 md:px-0"
+              href="#tentang"
+              >Tentang</a
+            >
+            <a
+              class="rounded-md px-3 py-2 text-sm font-medium text-slate-600 transition hover:text-violet-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 md:px-0"
+              href="#proyek"
+              >Proyek</a
+            >
+            <a
+              class="mt-2 rounded-full bg-brand-ink px-5 py-2.5 text-center text-sm font-semibold text-white transition hover:bg-violet-700 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 focus-visible:ring-offset-2 md:mt-0"
+              href="#kontak"
+              >Kontak</a
+            >
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section
+        id="home"
+        class="relative isolate overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 text-white"
+      >
+        <div class="hero-grid pointer-events-none absolute inset-0 -z-10"></div>
+        <div
+          class="hero-glow absolute left-1/2 top-[-12rem] -z-10 h-[30rem] w-[42rem] -translate-x-1/2 rounded-full bg-violet-500/10 blur-3xl"
+        ></div>
+        <div
+          class="absolute -left-24 top-12 -z-10 h-72 w-72 rounded-full bg-violet-500/20 blur-3xl"
+        ></div>
+        <div
+          class="absolute -right-20 bottom-0 -z-10 h-80 w-80 rounded-full bg-cyan-400/15 blur-3xl"
+        ></div>
+        <div
+          class="mx-auto grid max-w-6xl items-center gap-12 px-5 py-20 sm:px-8 sm:py-28 md:grid-cols-[1.25fr_0.75fr] md:gap-16"
+        >
+          <div class="order-2 text-center md:order-1 md:text-left">
+            <p
+              class="mb-5 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-brand-cyan"
+            >
+              <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+              Tersedia untuk proyek baru
+            </p>
+            <h1
+              class="text-4xl font-black leading-tight tracking-tight sm:text-5xl lg:text-6xl"
+            >
+              Halo, saya<br class="hidden sm:block" />
+              <span
+                class="bg-gradient-to-r from-brand-cyan to-brand-violet bg-clip-text text-transparent"
+                >Imam Fadhilah Al Farisi</span
+              >
+            </h1>
+            <p class="mt-5 text-lg font-medium text-slate-300 sm:text-xl">
+              Front-End Developer <span class="text-slate-500">|</span> UI
+              Designer
+            </p>
+            <p class="mx-auto mt-4 max-w-xl leading-7 text-slate-400 md:mx-0">
+              Saya merancang dan membangun pengalaman digital yang menarik,
+              responsif, dan mudah digunakan.
+            </p>
+            <div
+              class="mt-8 flex flex-col justify-center gap-3 sm:flex-row md:justify-start"
+            >
+              <a
+                href="#proyek"
+                class="rounded-full bg-brand-cyan px-6 py-3 text-center text-sm font-bold text-slate-950 shadow-lg shadow-cyan-950/30 transition hover:-translate-y-0.5 hover:bg-cyan-300 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900"
+              >
+                Lihat Proyek
+              </a>
+              <a
+                href="#kontak"
+                class="rounded-full border border-white/25 px-6 py-3 text-center text-sm font-bold text-white transition hover:border-white hover:bg-white/10 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900"
+              >
+                Hubungi Saya
+              </a>
+            </div>
+          </div>
+
+          <div class="order-1 flex justify-center md:order-2">
+            <div
+              class="relative flex h-56 w-56 items-center justify-center rounded-full border border-white/15 bg-gradient-to-br from-white/10 to-white/[0.03] shadow-2xl shadow-black/30 sm:h-64 sm:w-64"
+            >
+              <div
+                class="absolute inset-3 rounded-full border border-dashed border-white/20"
+              ></div>
+              <img
+                src="foto-profil.png"
+                alt="Foto profil Imam Fadhilah Al Farisi"
+                class="absolute inset-0 h-full w-full rounded-full object-cover object-[35%_center]"
+              />
+              <span
+                class="absolute -bottom-4 -right-4 rounded-2xl border border-white/10 bg-slate-800 px-4 py-2 text-xs font-semibold text-slate-200 shadow-xl"
+                >Kreatif &amp; kolaboratif</span
+              >
+            </div>
+          </div>
+        </div>
+        <div class="mx-auto max-w-6xl px-5 pb-8 sm:px-8">
+          <p
+            class="text-center text-xs font-medium uppercase tracking-[0.22em] text-slate-500 md:text-left"
+          >
+            Berbasis di Yogyakarta, Indonesia
+          </p>
+        </div>
+      </section>
+
+      <section id="tentang" class="scroll-mt-20 py-20 sm:py-24">
+        <div class="mx-auto max-w-6xl px-5 sm:px-8">
+          <div class="mb-12">
+            <p
+              class="text-sm font-bold uppercase tracking-[0.18em] text-violet-600"
+            >
+              Kenali saya
+            </p>
+            <h2
+              class="mt-2 text-3xl font-extrabold tracking-tight text-brand-ink sm:text-4xl"
+            >
+              Tentang Saya
+            </h2>
+          </div>
+          <div class="grid gap-12 md:grid-cols-2 md:gap-16">
+            <div class="space-y-5 leading-7 text-slate-600">
+              <p>
+                Saya merupakan mahasiswa Sistem Informasi semester 3 di
+                Universitas Ahmad Dahlan yang tertarik pada pengembangan
+                front-end. Saya senang mengubah ide menjadi website yang cepat,
+                responsif, dan nyaman digunakan, dari menyusun struktur hingga
+                memoles detail visual.
+              </p>
+              <p>
+                Dalam setiap proyek, saya mengutamakan desain yang jelas dan
+                kode yang mudah dirawat. Saya juga senang bekerja bersama tim
+                untuk menemukan solusi yang benar-benar membantu pengguna.
+              </p>
+              <p>
+                Di luar layar, biasanya saya mencari inspirasi desain baru,
+                belajar teknologi web, atau menikmati secangkir kopi.
+              </p>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-brand-ink">
+                Keahlian &amp; teknologi
+              </h3>
+              <p class="mt-2 text-sm leading-6 text-slate-500">
+                Tools yang saya gunakan untuk membawa ide ke dunia nyata.
+              </p>
+              <div class="mt-6 flex flex-wrap gap-3">
+                <span
+                  class="rounded-full border border-orange-200 bg-orange-50 px-4 py-2 text-sm font-semibold text-orange-700"
+                  >HTML</span
+                >
+                <span
+                  class="rounded-full border border-blue-200 bg-blue-50 px-4 py-2 text-sm font-semibold text-blue-700"
+                  >CSS</span
+                >
+                <span
+                  class="rounded-full border border-yellow-200 bg-yellow-50 px-4 py-2 text-sm font-semibold text-yellow-700"
+                  >JavaScript</span
+                >
+                <span
+                  class="rounded-full border border-cyan-200 bg-cyan-50 px-4 py-2 text-sm font-semibold text-cyan-700"
+                  >Tailwind CSS</span
+                >
+                <span
+                  class="rounded-full border border-sky-200 bg-sky-50 px-4 py-2 text-sm font-semibold text-sky-700"
+                  >React</span
+                >
+                <span
+                  class="rounded-full border border-violet-200 bg-violet-50 px-4 py-2 text-sm font-semibold text-violet-700"
+                  >Figma</span
+                >
+                <span
+                  class="rounded-full border border-slate-200 bg-slate-100 px-4 py-2 text-sm font-semibold text-slate-700"
+                  >Git &amp; GitHub</span
+                >
+                <span
+                  class="rounded-full border border-emerald-200 bg-emerald-50 px-4 py-2 text-sm font-semibold text-emerald-700"
+                  >Responsive Design</span
+                >
+              </div>
+              <div
+                class="mt-8 flex items-center gap-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"
+              >
+                <div
+                  class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-violet-100 text-lg font-bold text-violet-700"
+                >
+                  1+
+                </div>
+                <div>
+                  <p class="font-bold text-brand-ink">Tahun terus berkembang</p>
+                  <p class="text-sm text-slate-500">
+                    Belajar, bereksperimen, dan berkarya.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="proyek" class="scroll-mt-20 bg-white py-20 sm:py-24">
+        <div class="mx-auto max-w-6xl px-5 sm:px-8">
+          <div
+            class="mb-12 flex flex-col justify-between gap-4 sm:flex-row sm:items-end"
+          >
+            <div>
+              <p
+                class="text-sm font-bold uppercase tracking-[0.18em] text-violet-600"
+              >
+                Karya pilihan
+              </p>
+              <h2
+                class="mt-2 text-3xl font-extrabold tracking-tight text-brand-ink sm:text-4xl"
+              >
+                Proyek Terbaru
+              </h2>
+            </div>
+            <p class="max-w-md leading-6 text-slate-500">
+              Beberapa eksplorasi desain dan pengembangan yang pernah saya
+              kerjakan.
+            </p>
+          </div>
+
+          <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <article
+              class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-slate-200/70"
+            >
+              <div
+                class="relative flex h-48 items-center justify-center overflow-hidden bg-gradient-to-br from-violet-100 via-indigo-50 to-cyan-100"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+                  alt="Dashboard analitik dengan grafik dan visualisasi data"
+                  loading="lazy"
+                  class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+                <span
+                  class="absolute bottom-4 right-4 z-10 rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-violet-700"
+                  >01 / Dashboard</span
+                >
+              </div>
+              <div class="p-6">
+                <div class="mb-3 flex flex-wrap gap-2">
+                  <span
+                    class="rounded-full bg-violet-50 px-2.5 py-1 text-xs font-semibold text-violet-700"
+                    >React</span
+                  ><span
+                    class="rounded-full bg-cyan-50 px-2.5 py-1 text-xs font-semibold text-cyan-700"
+                    >Tailwind</span
+                  >
+                </div>
+                <h3 class="text-xl font-bold text-brand-ink">
+                  Insight Analytics
+                </h3>
+                <p class="mt-2 min-h-[3rem] text-sm leading-6 text-slate-500">
+                  Dashboard analitik dengan visualisasi data yang jelas dan
+                  mudah dipahami.
+                </p>
+                <a
+                  href="#kontak"
+                  class="mt-5 inline-flex items-center gap-2 text-sm font-bold text-violet-700 transition hover:gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-500"
+                  >Lihat Detail <span aria-hidden="true">→</span></a
+                >
+              </div>
+            </article>
+
+            <article
+              class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-slate-200/70"
+            >
+              <div
+                class="relative flex h-48 items-center justify-center overflow-hidden bg-gradient-to-br from-amber-100 via-rose-50 to-orange-100"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+                  alt="Secangkir kopi di samping biji kopi"
+                  loading="lazy"
+                  class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+                <span
+                  class="absolute bottom-4 right-4 z-10 rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-orange-700"
+                  >02 / E-commerce</span
+                >
+              </div>
+              <div class="p-6">
+                <div class="mb-3 flex flex-wrap gap-2">
+                  <span
+                    class="rounded-full bg-orange-50 px-2.5 py-1 text-xs font-semibold text-orange-700"
+                    >UI Design</span
+                  ><span
+                    class="rounded-full bg-blue-50 px-2.5 py-1 text-xs font-semibold text-blue-700"
+                    >JavaScript</span
+                  >
+                </div>
+                <h3 class="text-xl font-bold text-brand-ink">
+                  Savor Coffee Shop
+                </h3>
+                <p class="mt-2 min-h-[3rem] text-sm leading-6 text-slate-500">
+                  Pengalaman belanja kopi online yang hangat, simpel, dan
+                  menyenangkan.
+                </p>
+                <a
+                  href="#kontak"
+                  class="mt-5 inline-flex items-center gap-2 text-sm font-bold text-violet-700 transition hover:gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-500"
+                  >Lihat Detail <span aria-hidden="true">→</span></a
+                >
+              </div>
+            </article>
+
+            <article
+              class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-slate-200/70 md:col-span-2 lg:col-span-1"
+            >
+              <div
+                class="relative flex h-48 items-center justify-center overflow-hidden bg-gradient-to-br from-emerald-100 via-teal-50 to-sky-100"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+                  alt="Tanaman hijau yang tumbuh subur"
+                  loading="lazy"
+                  class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                />
+                <span
+                  class="absolute bottom-4 right-4 z-10 rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-emerald-700"
+                  >03 / Aplikasi</span
+                >
+              </div>
+              <div class="p-6">
+                <div class="mb-3 flex flex-wrap gap-2">
+                  <span
+                    class="rounded-full bg-emerald-50 px-2.5 py-1 text-xs font-semibold text-emerald-700"
+                    >Web App</span
+                  ><span
+                    class="rounded-full bg-cyan-50 px-2.5 py-1 text-xs font-semibold text-cyan-700"
+                    >Responsive</span
+                  >
+                </div>
+                <h3 class="text-xl font-bold text-brand-ink">Habit Garden</h3>
+                <p class="mt-2 min-h-[3rem] text-sm leading-6 text-slate-500">
+                  Aplikasi pelacak kebiasaan harian untuk membantu rutinitas
+                  tumbuh konsisten.
+                </p>
+                <a
+                  href="#kontak"
+                  class="mt-5 inline-flex items-center gap-2 text-sm font-bold text-violet-700 transition hover:gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-500"
+                  >Lihat Detail <span aria-hidden="true">→</span></a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="kontak" class="scroll-mt-20 bg-brand-ink text-slate-300">
+      <div class="mx-auto max-w-6xl px-5 py-14 sm:px-8">
+        <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
+          <div>
+            <a
+              href="#home"
+              class="text-xl font-extrabold tracking-tight text-white"
+              >imam<span class="text-brand-cyan">.</span></a
+            >
+            <p class="mt-4 max-w-xs text-sm leading-6 text-slate-400">
+              Punya ide menarik? Mari berkolaborasi dan membuat sesuatu yang
+              bermanfaat.
+            </p>
+            <a
+              href="mailto:imamfadhilah.af@gmail.com"
+              class="mt-4 inline-block text-sm font-semibold text-brand-cyan transition hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
+              >imamfadhilah.af@gmail.com</a
+            >
+          </div>
+          <div>
+            <h2 class="font-bold text-white">Navigasi</h2>
+            <ul class="mt-4 space-y-3 text-sm">
+              <li>
+                <a
+                  href="#home"
+                  class="transition hover:text-brand-cyan focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#tentang"
+                  class="transition hover:text-brand-cyan focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
+                  >Tentang</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#proyek"
+                  class="transition hover:text-brand-cyan focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
+                  >Proyek</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#kontak"
+                  class="transition hover:text-brand-cyan focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
+                  >Kontak</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="font-bold text-white">Temukan saya</h2>
+            <p class="mt-4 text-sm leading-6 text-slate-400">
+              Ikuti perjalanan dan karya terbaru saya di media sosial.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-3">
+              <a
+                href="https://github.com/imamalfarisi"
+                class="rounded-lg border border-slate-700 px-3 py-2 text-sm font-semibold transition hover:border-brand-cyan hover:text-brand-cyan focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
+                aria-label="GitHub"
+                >GitHub</a
+              >
+              <a
+                href="https://www.instagram.com/imamalfarisii_/"
+                class="rounded-lg border border-slate-700 px-3 py-2 text-sm font-semibold transition hover:border-brand-cyan hover:text-brand-cyan focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
+                aria-label="Instagram"
+                >Instagram</a
+              >
+            </div>
+          </div>
+        </div>
+        <div
+          class="mt-12 border-t border-slate-800 pt-6 text-center text-xs text-slate-500"
+        >
+          © 2026 Imam Fadhilah Al Farisi. Dibuat dengan semangat dan Tailwind CSS.
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const menuButton = document.getElementById("menu-button");
+      const navigationMenu = document.getElementById("navigation-menu");
+
+      menuButton.addEventListener("click", () => {
+        const isExpanded = menuButton.getAttribute("aria-expanded") === "true";
+        menuButton.setAttribute("aria-expanded", String(!isExpanded));
+        menuButton.setAttribute(
+          "aria-label",
+          isExpanded ? "Buka menu navigasi" : "Tutup menu navigasi",
+        );
+        navigationMenu.classList.toggle("hidden", isExpanded);
+      });
+
+      navigationMenu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          menuButton.setAttribute("aria-expanded", "false");
+          menuButton.setAttribute("aria-label", "Buka menu navigasi");
+          navigationMenu.classList.add("hidden");
+        });
+      });
+    </script>
+  </body>
+</html>
