@@ -8,6 +8,12 @@
       content="Portofolio Imam Fadhilah Al Farisi, Front-End Developer dan UI Designer."
     />
     <title>Imam Fadhilah Al Farisi — Front-End Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap"
+      rel="stylesheet"
+    />
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
       tailwind.config = {
@@ -37,7 +43,11 @@
           linear-gradient(rgba(148, 163, 184, 0.06) 1px, transparent 1px),
           linear-gradient(90deg, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
         background-size: 56px 56px;
-        mask-image: radial-gradient(ellipse at center, #000 0%, transparent 85%);
+        mask-image: radial-gradient(
+          ellipse at center,
+          #000 0%,
+          transparent 85%
+        );
       }
 
       @keyframes hero-glow-pulse {
@@ -68,6 +78,7 @@
     </style>
   </head>
   <body class="bg-slate-50 font-sans text-slate-800 antialiased">
+    <!-- Navbar: navigasi utama dan menu mobile -->
     <header
       class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur"
     >
@@ -134,6 +145,7 @@
     </header>
 
     <main>
+      <!-- Hero: pembuka portofolio dan informasi singkat -->
       <section
         id="home"
         class="relative isolate overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 text-white"
@@ -221,6 +233,7 @@
         </div>
       </section>
 
+      <!-- About: profil, deskripsi, dan keahlian -->
       <section id="tentang" class="scroll-mt-20 py-20 sm:py-24">
         <div class="mx-auto max-w-6xl px-5 sm:px-8">
           <div class="mb-12">
@@ -315,6 +328,7 @@
         </div>
       </section>
 
+      <!-- Projects: daftar karya pilihan -->
       <section id="proyek" class="scroll-mt-20 bg-white py-20 sm:py-24">
         <div class="mx-auto max-w-6xl px-5 sm:px-8">
           <div
@@ -333,8 +347,8 @@
               </h2>
             </div>
             <p class="max-w-md leading-6 text-slate-500">
-              Beberapa eksplorasi desain dan pengembangan yang pernah saya
-              kerjakan.
+              Tiga konsep produk digital dengan fokus pada kebutuhan pengguna,
+              alur yang jelas, dan tampilan responsif.
             </p>
           </div>
 
@@ -343,40 +357,91 @@
               class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-slate-200/70"
             >
               <div
-                class="relative flex h-48 items-center justify-center overflow-hidden bg-gradient-to-br from-violet-100 via-indigo-50 to-cyan-100"
+                class="relative flex h-48 items-center justify-center overflow-hidden bg-[#eeeae2]"
               >
-                <img
-                  src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
-                  alt="Dashboard analitik dengan grafik dan visualisasi data"
-                  loading="lazy"
-                  class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105"
-                />
+                <svg
+                  class="absolute inset-0 h-full w-full transition duration-500 group-hover:scale-105"
+                  viewBox="0 0 900 480"
+                  role="img"
+                  aria-label="Pratinjau antarmuka Aplikasi Sapa dengan pesan sapaan personal"
+                  preserveAspectRatio="xMidYMid slice"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <defs>
+                    <linearGradient id="sapa-bg" x1="0" y1="0" x2="1" y2="1">
+                      <stop stop-color="#f4f0e8" />
+                      <stop offset="1" stop-color="#e7e5dc" />
+                    </linearGradient>
+                    <linearGradient id="sapa-panel" x1="0" y1="0" x2="0" y2="1">
+                      <stop stop-color="#fffefa" />
+                      <stop offset="1" stop-color="#f8f6f0" />
+                    </linearGradient>
+                    <linearGradient id="sapa-accent" x1="0" y1="0" x2="1" y2="1">
+                      <stop stop-color="#457660" />
+                      <stop offset="1" stop-color="#2b5547" />
+                    </linearGradient>
+                    <filter id="sapa-shadow" x="-20%" y="-20%" width="140%" height="150%">
+                      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#34453b" flood-opacity=".16" />
+                    </filter>
+                  </defs>
+                  <rect width="900" height="480" fill="url(#sapa-bg)" />
+                  <path d="M0 395c188-51 355-37 522 4 131 32 258 27 378-8v89H0z" fill="#dedfd5" />
+                  <rect
+                    x="96"
+                    y="67"
+                    width="708"
+                    height="340"
+                    rx="22"
+                    fill="url(#sapa-panel)"
+                    filter="url(#sapa-shadow)"
+                  />
+                  <path d="M96 89q0-22 22-22h664q22 0 22 22v42H96z" fill="#f1efe9" />
+                  <circle cx="126" cy="99" r="5" fill="#cb8a7b" />
+                  <circle cx="146" cy="99" r="5" fill="#d5b16b" />
+                  <circle cx="166" cy="99" r="5" fill="#83a98d" />
+                  <path d="M193 99h180" stroke="#d8d6cf" stroke-linecap="round" stroke-width="7" />
+                  <rect x="129" y="166" width="34" height="34" rx="9" fill="#315c4d" />
+                  <text x="137" y="189" fill="#fffefa" font-family="Arial, sans-serif" font-size="15" font-weight="700">AF</text>
+                  <text x="176" y="189" fill="#314b40" font-family="Arial, sans-serif" font-size="17" font-weight="700">Aplikasi Sapa</text>
+                  <path d="M129 229h293" stroke="#e6e3da" stroke-width="1" />
+                  <text x="132" y="273" fill="#63806f" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">SAPAAN PERSONAL</text>
+                  <text x="129" y="324" fill="#283d34" font-family="Arial, sans-serif" font-size="42" font-weight="700">Halo, Farisi.</text>
+                  <text x="132" y="356" fill="#778078" font-family="Arial, sans-serif" font-size="17">Semoga harimu menyenangkan.</text>
+                  <rect x="540" y="163" width="218" height="174" rx="16" fill="#eeeee6" />
+                  <circle cx="649" cy="250" r="59" fill="#d8e0d4" />
+                  <circle cx="649" cy="250" r="43" fill="#c0d0c0" />
+                  <path d="M626 260c15-28 31-37 48-40-7 27-23 42-48 40z" fill="#607f68" />
+                  <path d="M632 256c10-11 20-20 35-29" fill="none" stroke="#e8eee3" stroke-width="2" />
+                  <path d="M594 312h110" stroke="#d7d9d0" stroke-linecap="round" stroke-width="5" />
+                  <rect x="132" y="374" width="135" height="15" rx="7.5" fill="url(#sapa-accent)" />
+                </svg>
                 <span
-                  class="absolute bottom-4 right-4 z-10 rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-violet-700"
-                  >01 / Dashboard</span
+                  class="absolute bottom-3 right-3 z-10 rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-emerald-700"
+                  >01 / Web App</span
                 >
               </div>
               <div class="p-6">
                 <div class="mb-3 flex flex-wrap gap-2">
                   <span
-                    class="rounded-full bg-violet-50 px-2.5 py-1 text-xs font-semibold text-violet-700"
-                    >React</span
+                    class="rounded-full bg-orange-50 px-2.5 py-1 text-xs font-semibold text-orange-700"
+                    >HTML &amp; CSS</span
                   ><span
                     class="rounded-full bg-cyan-50 px-2.5 py-1 text-xs font-semibold text-cyan-700"
-                    >Tailwind</span
+                    >JavaScript</span
                   >
                 </div>
-                <h3 class="text-xl font-bold text-brand-ink">
-                  Insight Analytics
-                </h3>
+                <h3 class="text-xl font-bold text-brand-ink">Aplikasi Sapa</h3>
                 <p class="mt-2 min-h-[3rem] text-sm leading-6 text-slate-500">
-                  Dashboard analitik dengan visualisasi data yang jelas dan
-                  mudah dipahami.
+                  Aplikasi sederhana untuk membuat sapaan personal dengan
+                  memasukkan nama, dikemas dalam tampilan yang ramah dan
+                  responsif.
                 </p>
                 <a
-                  href="#kontak"
+                  href="https://imamalfarisi.github.io/Aplikasi-Sapa/"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   class="mt-5 inline-flex items-center gap-2 text-sm font-bold text-violet-700 transition hover:gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-500"
-                  >Lihat Detail <span aria-hidden="true">→</span></a
+                  >Lihat Proyek <span aria-hidden="true">→</span></a
                 >
               </div>
             </article>
@@ -385,14 +450,119 @@
               class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-slate-200/70"
             >
               <div
-                class="relative flex h-48 items-center justify-center overflow-hidden bg-gradient-to-br from-amber-100 via-rose-50 to-orange-100"
+                class="relative flex h-48 items-center justify-center overflow-hidden bg-[#f7eadb]"
               >
-                <img
-                  src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
-                  alt="Secangkir kopi di samping biji kopi"
-                  loading="lazy"
-                  class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105"
-                />
+                <svg
+                  class="absolute inset-0 h-full w-full transition duration-500 group-hover:scale-105"
+                  viewBox="0 0 900 480"
+                  role="img"
+                  aria-label="Ilustrasi Kopi Santai dengan secangkir kopi hangat dan biji kopi"
+                  preserveAspectRatio="xMidYMid slice"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <defs>
+                    <linearGradient id="coffee-bg" x1="0" y1="0" x2="1" y2="1">
+                      <stop stop-color="#f2e7d9" />
+                      <stop offset="1" stop-color="#e6d3bf" />
+                    </linearGradient>
+                    <linearGradient id="coffee-ceramic" x1="0" y1="0" x2="1" y2="0">
+                      <stop stop-color="#ded2c4" />
+                      <stop offset=".3" stop-color="#fffdf8" />
+                      <stop offset=".72" stop-color="#f5eee4" />
+                      <stop offset="1" stop-color="#d5c6b5" />
+                    </linearGradient>
+                    <linearGradient id="coffee-liquid" x1="0" y1="0" x2="0" y2="1">
+                      <stop stop-color="#bb8052" />
+                      <stop offset=".35" stop-color="#75452f" />
+                      <stop offset="1" stop-color="#47291e" />
+                    </linearGradient>
+                    <filter id="coffee-shadow" x="-30%" y="-30%" width="160%" height="180%">
+                      <feDropShadow dx="0" dy="13" stdDeviation="13" flood-color="#60432f" flood-opacity=".22" />
+                    </filter>
+                  </defs>
+                  <rect width="900" height="480" fill="url(#coffee-bg)" />
+                  <circle cx="158" cy="92" r="118" fill="#fffaf2" opacity=".22" />
+                  <circle cx="795" cy="387" r="172" fill="#caa98a" opacity=".14" />
+                  <path
+                    d="M0 375c175-50 336-24 488 17 158 42 293 29 412-10v98H0z"
+                    fill="#d8c0a6"
+                  />
+                  <g fill="none" stroke="#b87750" stroke-linecap="round">
+                    <path d="M370 125c-27-26 22-38-3-69" stroke-width="5" opacity=".55" />
+                    <path d="M437 121c-25-27 21-39-4-70" stroke-width="5" opacity=".55" />
+                    <path d="M503 126c-26-26 22-38-3-69" stroke-width="5" opacity=".55" />
+                  </g>
+                  <ellipse cx="438" cy="366" rx="216" ry="26" fill="#76533b" opacity=".16" />
+                  <g filter="url(#coffee-shadow)">
+                  <ellipse cx="438" cy="350" rx="190" ry="27" fill="#dfd1c1" />
+                  <ellipse cx="438" cy="345" rx="183" ry="23" fill="url(#coffee-ceramic)" />
+                  <path
+                    d="M311 207h234l-21 127c-4 28-28 48-56 48h-80c-28 0-52-20-56-48z"
+                    fill="url(#coffee-ceramic)"
+                  />
+                  <path
+                    d="M544 232h34c29 0 48 22 44 49l-4 22c-4 23-22 39-45 39h-54"
+                    fill="none"
+                    stroke="#e9ddce"
+                    stroke-width="27"
+                  />
+                  <path
+                    d="M315 220h226l-4 21H319z"
+                    fill="url(#coffee-liquid)"
+                  />
+                  <ellipse cx="428" cy="218" rx="113" ry="22" fill="#513020" />
+                  <ellipse cx="428" cy="216" rx="98" ry="16" fill="url(#coffee-liquid)" />
+                  <path
+                    d="M400 218c16-15 42-15 58 0-16 13-42 13-58 0z"
+                    fill="#ead0a9"
+                  />
+                  <path d="M337 252c7 45 14 71 30 88" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="8" opacity=".48" />
+                  </g>
+                  <text
+                    x="112"
+                    y="198"
+                    fill="#70452f"
+                    font-family="Arial, sans-serif"
+                    font-size="24"
+                    font-weight="700"
+                    letter-spacing="4"
+                  >
+                    KOPI SANTAI
+                  </text>
+                  <g fill="#70452f">
+                    <ellipse cx="704" cy="167" rx="25" ry="15" transform="rotate(-32 704 167)" />
+                    <path
+                      d="M685 178c14-9 27-19 38-31"
+                      fill="none"
+                      stroke="#d7a47c"
+                      stroke-linecap="round"
+                      stroke-width="4"
+                    />
+                    <ellipse cx="765" cy="218" rx="25" ry="15" transform="rotate(22 765 218)" />
+                    <path
+                      d="M744 211c15 7 28 13 42 18"
+                      fill="none"
+                      stroke="#d7a47c"
+                      stroke-linecap="round"
+                      stroke-width="4"
+                    />
+                    <ellipse cx="702" cy="259" rx="25" ry="15" transform="rotate(-18 702 259)" />
+                    <path
+                      d="M681 264c14-5 28-9 42-11"
+                      fill="none"
+                      stroke="#d7a47c"
+                      stroke-linecap="round"
+                      stroke-width="4"
+                    />
+                  </g>
+                  <path
+                    d="M147 303c21-18 40-18 58 0m-29-30v61"
+                    fill="none"
+                    stroke="#bf8b61"
+                    stroke-linecap="round"
+                    stroke-width="7"
+                  />
+                </svg>
                 <span
                   class="absolute bottom-4 right-4 z-10 rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-orange-700"
                   >02 / E-commerce</span
@@ -408,17 +578,17 @@
                     >JavaScript</span
                   >
                 </div>
-                <h3 class="text-xl font-bold text-brand-ink">
-                  Savor Coffee Shop
-                </h3>
+                <h3 class="text-xl font-bold text-brand-ink">Kopi Santai</h3>
                 <p class="mt-2 min-h-[3rem] text-sm leading-6 text-slate-500">
-                  Pengalaman belanja kopi online yang hangat, simpel, dan
-                  menyenangkan.
+                  Website bertema kedai kopi dengan suasana hangat, menyajikan
+                  informasi dan tampilan seputar Kopi Santai secara responsif.
                 </p>
                 <a
-                  href="#kontak"
+                  href="https://imamalfarisi.github.io/Kopi-Santai/"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   class="mt-5 inline-flex items-center gap-2 text-sm font-bold text-violet-700 transition hover:gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-500"
-                  >Lihat Detail <span aria-hidden="true">→</span></a
+                  >Lihat Proyek <span aria-hidden="true">→</span></a
                 >
               </div>
             </article>
@@ -427,14 +597,73 @@
               class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-slate-200/70 md:col-span-2 lg:col-span-1"
             >
               <div
-                class="relative flex h-48 items-center justify-center overflow-hidden bg-gradient-to-br from-emerald-100 via-teal-50 to-sky-100"
+                class="relative flex h-48 items-center justify-center overflow-hidden bg-[#e6f2e9]"
               >
-                <img
-                  src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
-                  alt="Tanaman hijau yang tumbuh subur"
-                  loading="lazy"
-                  class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105"
-                />
+                <svg
+                  class="absolute inset-0 h-full w-full transition duration-500 group-hover:scale-105"
+                  viewBox="0 0 900 480"
+                  role="img"
+                  aria-label="Ilustrasi Habit Garden dengan daftar rutinitas dan tanaman yang tumbuh"
+                  preserveAspectRatio="xMidYMid slice"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <defs>
+                    <linearGradient id="habit-bg" x1="0" y1="0" x2="1" y2="1">
+                      <stop stop-color="#e9eee7" />
+                      <stop offset="1" stop-color="#dce6dc" />
+                    </linearGradient>
+                    <linearGradient id="habit-leaf" x1="0" y1="0" x2="1" y2="1">
+                      <stop stop-color="#91ad85" />
+                      <stop offset=".55" stop-color="#54775b" />
+                      <stop offset="1" stop-color="#345a45" />
+                    </linearGradient>
+                    <linearGradient id="habit-pot" x1="0" y1="0" x2="1" y2="0">
+                      <stop stop-color="#a96e50" />
+                      <stop offset=".42" stop-color="#d09a75" />
+                      <stop offset="1" stop-color="#996044" />
+                    </linearGradient>
+                    <filter id="habit-shadow" x="-20%" y="-20%" width="140%" height="150%">
+                      <feDropShadow dx="0" dy="12" stdDeviation="15" flood-color="#3e5946" flood-opacity=".14" />
+                    </filter>
+                  </defs>
+                  <rect width="900" height="480" fill="url(#habit-bg)" />
+                  <path d="M0 410c205-51 377-38 538 1 128 31 246 27 362-7v76H0z" fill="#d2ded0" />
+                  <rect x="76" y="61" width="748" height="358" rx="22" fill="#fcfcf8" filter="url(#habit-shadow)" />
+                  <text x="112" y="113" fill="#344b3b" font-family="Arial, sans-serif" font-size="23" font-weight="700">Habit Garden</text>
+                  <text x="112" y="143" fill="#879187" font-family="Arial, sans-serif" font-size="14">Perkembangan rutinitasmu hari ini</text>
+                  <path d="M112 166h676" stroke="#e8e9e2" />
+                  <text x="115" y="204" fill="#718073" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1">KEBIASAAN</text>
+                  <text x="387" y="204" fill="#718073" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1">PROGRES</text>
+                  <g font-family="Arial, sans-serif" font-size="17" fill="#435447">
+                    <text x="115" y="247">Minum air</text>
+                    <text x="115" y="291">Membaca</text>
+                    <text x="115" y="335">Berjalan santai</text>
+                  </g>
+                  <g fill="#3f7654">
+                    <rect x="388" y="228" width="106" height="8" rx="4" />
+                    <rect x="388" y="272" width="80" height="8" rx="4" />
+                    <rect x="388" y="316" width="54" height="8" rx="4" />
+                  </g>
+                  <g fill="#e8ece5">
+                    <rect x="388" y="240" width="125" height="4" rx="2" />
+                    <rect x="388" y="284" width="125" height="4" rx="2" />
+                    <rect x="388" y="328" width="125" height="4" rx="2" />
+                  </g>
+                  <path d="M550 189v176" stroke="#e8e9e2" />
+                  <g>
+                    <ellipse cx="682" cy="370" rx="88" ry="15" fill="#52634f" opacity=".14" />
+                    <path d="M620 330h124l-13 54c-3 12-13 20-25 20h-48c-12 0-22-8-25-20z" fill="url(#habit-pot)" />
+                    <path d="M614 323h136v15H614z" fill="#9d684e" />
+                    <path d="M682 325c-3-58 6-103 0-164" fill="none" stroke="#536f4f" stroke-linecap="round" stroke-width="7" />
+                    <path d="M680 289c-49-9-73-34-72-75 37 1 66 23 72 75z" fill="url(#habit-leaf)" />
+                    <path d="M683 271c4-48 28-76 66-84 9 39-12 72-66 84z" fill="url(#habit-leaf)" />
+                    <path d="M680 239c-38-14-55-41-48-76 33 8 51 33 48 76z" fill="url(#habit-leaf)" />
+                    <path d="M683 216c9-41 31-62 65-63 4 34-17 58-65 63z" fill="url(#habit-leaf)" />
+                    <path d="M680 291c-27-23-44-44-60-72m63 53c22-21 39-42 56-70m-59 37c-18-22-31-43-42-68m43 45c16-16 31-34 46-54" fill="none" stroke="#b3c39f" stroke-linecap="round" stroke-width="2" opacity=".8" />
+                    <path d="M637 340h104" stroke="#e2b696" stroke-linecap="round" stroke-width="3" opacity=".55" />
+                  </g>
+                  <text x="579" y="123" fill="#718073" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1">TUMBUH KONSISTEN</text>
+                </svg>
                 <span
                   class="absolute bottom-4 right-4 z-10 rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-emerald-700"
                   >03 / Aplikasi</span
@@ -452,13 +681,15 @@
                 </div>
                 <h3 class="text-xl font-bold text-brand-ink">Habit Garden</h3>
                 <p class="mt-2 min-h-[3rem] text-sm leading-6 text-slate-500">
-                  Aplikasi pelacak kebiasaan harian untuk membantu rutinitas
-                  tumbuh konsisten.
+                  Aplikasi untuk membantu membangun kebiasaan positif dengan
+                  mencatat rutinitas dan memantau perkembangan secara bertahap.
                 </p>
                 <a
-                  href="#kontak"
+                  href="https://imamalfarisi.github.io/Habit-Garden/"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   class="mt-5 inline-flex items-center gap-2 text-sm font-bold text-violet-700 transition hover:gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-500"
-                  >Lihat Detail <span aria-hidden="true">→</span></a
+                  >Lihat Proyek <span aria-hidden="true">→</span></a
                 >
               </div>
             </article>
@@ -467,6 +698,7 @@
       </section>
     </main>
 
+    <!-- Footer: kontak dan tautan sosial -->
     <footer id="kontak" class="scroll-mt-20 bg-brand-ink text-slate-300">
       <div class="mx-auto max-w-6xl px-5 py-14 sm:px-8">
         <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
@@ -529,6 +761,8 @@
                 href="https://github.com/imamalfarisi"
                 class="rounded-lg border border-slate-700 px-3 py-2 text-sm font-semibold transition hover:border-brand-cyan hover:text-brand-cyan focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
                 aria-label="GitHub"
+                target="_blank"
+                rel="noopener noreferrer"
                 >GitHub</a
               >
               <a
@@ -543,15 +777,19 @@
         <div
           class="mt-12 border-t border-slate-800 pt-6 text-center text-xs text-slate-500"
         >
-          © 2026 Imam Fadhilah Al Farisi. Dibuat dengan semangat dan Tailwind CSS.
+          © 2026 Imam Fadhilah Al Farisi. Dibuat dengan semangat dan Tailwind
+          CSS.
         </div>
       </div>
     </footer>
 
+    <!-- Script Menu Mobile: membuka dan menutup navigasi pada layar kecil -->
     <script>
+      // Ambil elemen tombol dan menu agar dapat dikontrol oleh JavaScript.
       const menuButton = document.getElementById("menu-button");
       const navigationMenu = document.getElementById("navigation-menu");
 
+      // Saat tombol ditekan, ubah status terbuka menu dan ikon aksesibilitas.
       menuButton.addEventListener("click", () => {
         const isExpanded = menuButton.getAttribute("aria-expanded") === "true";
         menuButton.setAttribute("aria-expanded", String(!isExpanded));
@@ -562,6 +800,7 @@
         navigationMenu.classList.toggle("hidden", isExpanded);
       });
 
+      // Tutup menu otomatis setelah salah satu tautan navigasi dipilih.
       navigationMenu.querySelectorAll("a").forEach((link) => {
         link.addEventListener("click", () => {
           menuButton.setAttribute("aria-expanded", "false");
